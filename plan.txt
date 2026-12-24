@@ -1,0 +1,609 @@
+FOOD ORDERING APP – PROJECT PLAN
+1. Project Overview
+
+Build a beginner-friendly full-stack Food Ordering Application where customers can browse food, add items to their cart, and place orders.
+
+Technology Stack
+
+Frontend:
+
+HTML5
+CSS3
+Vanilla JavaScript (ES Modules)
+JavaScript import/export syntax
+
+Backend:
+
+Node.js
+Express.js
+ES Modules (import/export)
+
+Database:
+
+MongoDB
+Mongoose
+
+Additional:
+
+LocalStorage for cart management
+Fetch API for frontend-backend communication
+Cash on Delivery payment method
+Project Configuration Rules
+Use ES Modules throughout the frontend and backend.
+Use import and export instead of require() and module.exports.
+Add "type": "module" in backend package.json.
+Use .js files with ES Module syntax.
+Use <script type="module"> in HTML files.
+Separate code into reusable modules.
+Use named or default exports where appropriate.
+Maintain clean and modular folder structures.
+
+
+3. Main Features
+Customer Website
+Homepage
+Restaurant logo and navigation.
+Hero section.
+Featured food items.
+Food categories.
+Food Menu
+Display all food items.
+Food images, names, descriptions and prices.
+Search food.
+Filter by category.
+Add to Cart functionality.
+Shopping Cart
+Display selected items.
+Increase/decrease quantities.
+Remove items.
+Calculate subtotal and total.
+Store cart in LocalStorage.
+Checkout Page
+Customer name.
+Phone number.
+Delivery address.
+Order summary.
+Cash on Delivery.
+Place Order button.
+Order Confirmation
+Display order number.
+Show ordered items.
+Display total amount.
+Show order status.
+Admin Dashboard
+Dashboard
+Total orders.
+Total food items.
+Revenue statistics.
+Food Management
+Add food items.
+Edit food items.
+Delete food items.
+View all food items.
+Order Management
+View customer orders.
+View order details.
+Update order status.
+
+Order statuses:
+
+Pending
+Preparing
+Out for Delivery
+Delivered
+Cancelled
+
+Admin access must be protected before public deployment.
+
+4. MongoDB Collections
+Food Collection
+name
+description
+price
+category
+image
+available
+Order Collection
+customerName
+phone
+address
+items
+totalAmount
+paymentMethod
+status
+createdAt
+5. Backend API Endpoints
+Food APIs
+GET /api/foods – Get all food.
+GET /api/foods/:id – Get one food item.
+POST /api/foods – Add food.
+PUT /api/foods/:id – Update food.
+DELETE /api/foods/:id – Delete food.
+Order APIs
+POST /api/orders – Place an order.
+GET /api/orders – Get all orders.
+GET /api/orders/:id – Get order details.
+PATCH /api/orders/:id/status – Update order status.
+6. Development Phases
+
+Phase 1: Project setup and folder structure.
+
+Phase 2: Design frontend pages using HTML, CSS and JavaScript.
+
+Phase 3: Set up Node.js and Express backend.
+
+Phase 4: Connect MongoDB and create database models.
+
+Phase 5: Fetch and display food items dynamically.
+
+Phase 6: Implement shopping cart using LocalStorage.
+
+Phase 7: Implement checkout and order placement.
+
+Phase 8: Build admin dashboard.
+
+Phase 9: Test APIs, fix bugs and improve responsive design.
+
+7. Design Requirements
+Modern and attractive restaurant design.
+Primary color: Orange (#F97316).
+Background: Cream (#FFF7ED).
+Text: Dark Brown (#292524).
+Success color: Green (#16A34A).
+Attractive food images.
+Rounded food cards.
+Clean navigation.
+Mobile-responsive layout.
+Consistent spacing and typography.
+8. Project Rules
+Use HTML, CSS and Vanilla JavaScript only.
+Do not use React or other frontend frameworks.
+No customer authentication in the initial version.
+No online payment gateway.
+No Socket.IO.
+Use Fetch API for communication.
+Keep frontend and backend separate.
+Write clean, modular and beginner-friendly code.
+Validate all user inputs.
+Calculate order prices on the backend using database values.
+Never trust prices submitted by the frontend.
+Test every feature before moving to the next phase.
+Do not rewrite existing code unnecessarily.
+
+IMPORTANT: Develop the project phase by phase. Do not generate the entire application at once. Explain important code and test each feature before proceeding.
+
+
+
+
+phases :
+
+PHASE 1 – FRONTEND DEVELOPMENT
+
+I am building a Food Ordering Application using HTML, CSS, Vanilla JavaScript, Node.js, Express.js and MongoDB.
+
+In this phase, focus ONLY on frontend development.
+
+1. Technologies
+HTML5
+CSS3
+Vanilla JavaScript (ES Modules)
+LocalStorage for cart management
+
+Do not use React, Vue, Angular,  Tailwind CSS.
+
+2. Pages to Create
+Homepage (index.html)
+Food Menu (menu.html)
+Shopping Cart (cart.html)
+Checkout (checkout.html)
+Order Confirmation (confirmation.html)
+3. Homepage
+Create a modern navigation bar.
+Add restaurant logo/name.
+Create an attractive hero section.
+Add a Browse Menu button.
+Display popular food categories.
+Display featured food items.
+Add a footer.
+4. Food Menu
+Display food cards with images, names, descriptions and prices.
+Add food categories.
+Implement category filtering.
+Implement food search.
+Add Add to Cart buttons.
+Initially use sample food data stored in a separate JavaScript module.
+5. Shopping Cart
+Add food items to cart.
+Increase and decrease quantities.
+Remove items from cart.
+Calculate subtotal and total.
+Display an empty cart message.
+Save cart data in LocalStorage.
+Restore cart data after page refresh.
+6. Checkout
+Create a customer details form.
+Fields: name, phone number and delivery address.
+Display order summary.
+Add Cash on Delivery as the payment method.
+Add Place Order button.
+Validate all form fields.
+
+For now, simulate order placement using frontend JavaScript. Do not connect MongoDB yet.
+
+7. Order Confirmation
+Display a success message.
+Display order details.
+Display total amount.
+Show a temporary order reference.
+8. Design Requirements
+
+Use a modern restaurant design.
+
+Color palette:
+
+Primary: Orange (#F97316)
+Background: Cream (#FFF7ED)
+Text: Dark Brown (#292524)
+Success: Green (#16A34A)
+
+Design requirements:
+
+Attractive food images.
+Rounded food cards.
+Clean navigation.
+Modern typography.
+Consistent spacing.
+Responsive layout for mobile, tablet and desktop.
+Attractive hover effects.
+9. Code Organization
+Keep HTML, CSS and JavaScript in separate files.
+Use JavaScript ES Modules with import/export.
+Use script type="module" in HTML.
+Separate reusable JavaScript functions into modules.
+Avoid duplicate code.
+10. Important Instructions
+First inspect the existing project files.
+Create a clean frontend folder structure.
+Do not create backend files in this phase.
+Use sample data for food items.
+Make all frontend interactions functional.
+and update name of ember and Ember to Tanzeela's.
+Test navigation, cart functionality and LocalStorage.
+Do not move to the next phase automatically.
+Explain the important files and functionality created.
+
+
+PHASE 2 – BACKEND AND DATABASE DEVELOPMENT
+
+Now develop the backend for my existing Food Ordering Application.
+and update name of ember and Ember to Tanzeela's
+IMPORTANT: Inspect the existing project before making changes. Do not modify or recreate the frontend unnecessarily.
+
+1. Technologies
+Node.js
+Express.js
+MongoDB
+Mongoose
+ES Modules
+
+Use import/export syntax everywhere.
+
+Add "type": "module" to package.json.
+
+2. Backend Setup
+Initialize backend package.json.
+Install required dependencies.
+Configure Express server.
+Configure dotenv.
+Configure CORS.
+Configure express.json().
+Connect MongoDB using Mongoose.
+Add centralized error handling.
+3. Folder Structure
+
+Create organized folders:
+
+config
+models
+controllers
+routes
+middleware
+4. Database Models
+Food Model
+
+Fields:
+
+name
+description
+price
+category
+image
+available
+createdAt
+
+Add appropriate validation.
+
+Order Model
+
+Fields:
+
+customerName
+phone
+address
+items
+totalAmount
+paymentMethod
+status
+createdAt
+
+Each order item should contain:
+
+foodId
+name
+price
+quantity
+5. Food APIs
+
+Create the following endpoints:
+
+GET /api/foods
+
+Get all available food items.
+
+GET /api/foods/:id
+
+Get a specific food item.
+
+POST /api/foods
+
+Add a new food item.
+
+PUT /api/foods/:id
+
+Update a food item.
+
+DELETE /api/foods/:id
+
+Delete a food item.
+6. Order APIs
+
+POST /api/orders
+
+Validate customer information.
+Validate food IDs and quantities.
+Calculate prices using MongoDB food records.
+Calculate the final order amount on the backend.
+Save the order in MongoDB.
+
+GET /api/orders
+
+Retrieve all orders.
+
+GET /api/orders/:id
+
+Retrieve a specific order.
+
+PATCH /api/orders/:id/status
+
+Update order status.
+7. Validation and Security
+Validate all incoming data.
+Prevent invalid prices and quantities.
+Never trust prices received from frontend.
+Handle invalid MongoDB IDs.
+Handle missing food items.
+Add proper error responses.
+Keep database credentials in .env.
+Do not expose sensitive information.
+
+Admin API routes are for local development only at this stage. Do not expose them publicly without authentication and authorization.
+
+8. Important Instructions
+Use ES Modules everywhere.
+Keep code modular and reusable.
+Do not use CommonJS.
+Test all API endpoints.
+Explain each model, controller and route.
+Do not rewrite frontend files.
+Do not automatically move to the next phase.
+
+
+PHASE 3 – FRONTEND AND BACKEND INTEGRATION
+
+Now integrate my existing frontend with my Node.js, Express.js and MongoDB backend.
+
+IMPORTANT:
+
+Inspect existing frontend and backend code.
+Reuse existing files and functions.
+Do not recreate the entire project.
+Maintain the current design.
+Use Vanilla JavaScript ES Modules.
+1. Food Menu Integration
+Remove the temporary sample food data.
+Fetch food items from GET /api/foods.
+Display food items dynamically.
+Implement category filtering.
+Implement food search.
+Display loading and error messages.
+2. Shopping Cart Integration
+Implement Add to Cart functionality.
+Increase and decrease item quantities.
+Remove items.
+Calculate subtotal and total.
+Store cart data in LocalStorage.
+Restore cart after page refresh.
+Update cart count across pages.
+3. Checkout Integration
+Collect customer name.
+Collect phone number.
+Collect delivery address.
+Display complete order summary.
+Use Cash on Delivery.
+Validate customer information.
+Submit order using POST /api/orders.
+4. Order Placement
+Send food IDs and quantities to the backend.
+Backend must calculate all prices.
+Save order in MongoDB.
+Handle successful and unsuccessful requests.
+Clear LocalStorage cart only after successful order placement.
+Redirect to confirmation page after success.
+5. Order Confirmation
+
+Display:
+
+Order reference.
+Customer information.
+Ordered food items.
+Quantity of each item.
+Total amount.
+Payment method.
+Order status.
+
+Retrieve actual order information from the backend.
+
+6. Frontend Quality
+Add loading indicators.
+Add success and error messages.
+Prevent duplicate order submissions.
+Handle network errors.
+Validate all forms.
+Ensure mobile responsiveness.
+7. Important Instructions
+Use Fetch API.
+Use ES Modules with import/export.
+Keep frontend and backend separate.
+Never trust frontend prices.
+Do not introduce React.
+Do not introduce Socket.IO.
+Test the entire customer ordering workflow.
+Fix existing errors without unnecessarily rewriting working code.
+Explain the integration process.
+Do not move to the next phase automatically.
+
+
+PHASE 4 – ADMIN DASHBOARD AND FINAL TESTING
+
+Now develop the Admin Dashboard for my existing Food Ordering Application.
+
+Inspect all existing project files before making changes.
+
+Do not unnecessarily rewrite existing frontend or backend code.
+
+1. Admin Dashboard
+
+Create an attractive and responsive admin dashboard.
+
+Display:
+
+Total food items.
+Total orders.
+Pending orders.
+Delivered orders.
+Total revenue from valid orders.
+2. Food Management
+
+Create a food management page.
+
+Features:
+
+Display all food items.
+Add new food items.
+Edit food information.
+Delete food items.
+Update food availability.
+Validate food forms.
+
+Food fields:
+
+Name.
+Description.
+Price.
+Category.
+Image URL.
+Availability.
+
+Use the existing food APIs.
+
+3. Order Management
+
+Create an order management page.
+
+Features:
+
+Display all customer orders.
+View complete order details.
+Display customer information.
+Display ordered food and quantities.
+Display total amount.
+Update order status.
+
+Order statuses:
+
+Pending.
+Preparing.
+Out for Delivery.
+Delivered.
+Cancelled.
+
+Use the existing order APIs.
+
+4. Admin Security
+Do not leave admin APIs publicly accessible in production.
+Implement admin authentication and authorization before deployment.
+Validate all admin operations on the backend.
+Do not rely on frontend-only access restrictions.
+5. Final Testing
+
+Test the following:
+
+Customer Website:
+
+Homepage navigation.
+Food menu.
+Search and category filters.
+Add to Cart.
+Quantity updates.
+Remove items.
+LocalStorage persistence.
+Checkout form validation.
+Order placement.
+Order confirmation.
+
+Backend:
+
+MongoDB connection.
+Food CRUD APIs.
+Order creation.
+Order retrieval.
+Order status updates.
+Invalid request handling.
+Error handling.
+
+Admin Dashboard:
+
+Add food.
+Edit food.
+Delete food.
+View orders.
+Update order status.
+Dashboard statistics.
+6. Final Improvements
+Fix all discovered bugs.
+Improve responsive design.
+Improve loading and error states.
+Remove unnecessary code.
+Check for duplicate functions.
+Ensure consistent naming.
+Ensure frontend and backend work together.
+7. Final Instructions
+Use ES Modules everywhere.
+Keep HTML, CSS and JavaScript separate.
+Maintain the existing project architecture.
+Do not introduce React or Socket.IO.
+Do not break existing working functionality.
+Explain all major changes.
+Provide instructions for running the application locally.
+
+Do not claim that a feature works until it has actually been tested.

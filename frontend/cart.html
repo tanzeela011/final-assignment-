@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart — Ember Kitchen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <span class="section-eyebrow">Your Order</span>
+          <h1>Shopping Cart</h1>
+          <p>Review your dishes, adjust quantities, and proceed to checkout whenever you're ready.</p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0.5rem">
+        <div class="container">
+          <div class="split-layout" id="cart-layout" hidden>
+            <div>
+              <div class="cart-header-bar">
+                <span id="cart-item-summary"></span>
+                <button type="button" class="btn btn-ghost btn-sm" id="clear-cart-btn">
+                  Clear Cart
+                </button>
+              </div>
+              <div class="cart-list" id="cart-items"></div>
+            </div>
+
+            <aside class="summary-card" aria-label="Order summary">
+              <h2 class="summary-title">Order Summary</h2>
+              <div class="summary-rows">
+                <div class="summary-row">
+                  <span>Subtotal</span>
+                  <strong id="summary-subtotal">$0.00</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Delivery</span>
+                  <span class="free-tag" id="summary-delivery">Free</span>
+                </div>
+                <div class="summary-row">
+                  <span>Payment Method</span>
+                  <strong>Cash on Delivery</strong>
+                </div>
+              </div>
+              <div class="summary-total">
+                <span>Total</span>
+                <span id="summary-total">$0.00</span>
+              </div>
+              <a href="checkout.html" class="btn btn-primary btn-lg btn-block">
+                Proceed to Checkout
+              </a>
+              <p class="summary-note">
+                <a href="menu.html" class="text-link">← Continue browsing menu</a>
+              </p>
+            </aside>
+          </div>
+
+          <div class="empty-state" id="cart-empty" hidden>
+            <div class="empty-icon" aria-hidden="true">🛒</div>
+            <h2>Your cart is empty</h2>
+            <p>
+              Looks like you haven't added any dishes yet. Explore our menu and add your favorites!
+            </p>
+            <a href="menu.html" class="btn btn-primary btn-lg">Browse Menu</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module" src="js/pages/cartPage.js"></script>
+  </body>
+</html>

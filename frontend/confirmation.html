@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Confirmed — Ember Kitchen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+
+    <main>
+      <section class="section">
+        <div class="container confirmation-wrap">
+          <div class="confirmation-card" id="confirmation-card" hidden></div>
+
+          <div class="empty-state" id="confirmation-empty" hidden>
+            <div class="empty-icon" aria-hidden="true">🧾</div>
+            <h2>No recent order found</h2>
+            <p>Place an order from our menu to see your confirmation details here.</p>
+            <a href="menu.html" class="btn btn-primary btn-lg">Browse Menu</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script type="module" src="js/pages/confirmationPage.js"></script>
+  </body>
+</html>
